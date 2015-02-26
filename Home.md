@@ -1,7 +1,11 @@
 # How to create/update a catalog entry
 
-1. Request for an invitation to the team _contrib-author_.
-2. Follow the steps:
+## Prerequisites:
+  * You have a clone of the qooxdoo repo (HEAD is on the tip of `master` XOR you have to change the value of `CONTRIB_CATALOG_BASEURL` in `tool/data/config/base.json` manually).
+  * You are already a member of the team _contrib-author_. 
+    Request for that on our mailing list (qooxdoo-devel@lists.sourceforge.net).
+
+## Follow the steps:
   * `git clone https://github.com/qooxdoo-contrib/catalog.git catalog.git`
   * `cd catalog.git`
   * create/update files
