@@ -30,6 +30,7 @@
 ### Follow the steps:
   * `cd bin`
   * `./create-contrib-index.py`
+  * `cd ..`
   * `git checkout gh-pages`
   * `mv contribindex.json json/`
   * `python -m SimpleHTTPServer 8000`
