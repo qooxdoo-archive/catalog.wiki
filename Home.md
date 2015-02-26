@@ -6,8 +6,8 @@
   * `cd catalog.git`
   * create/update files
   * `[jshint ../path/to/catalog/Manifest.json]` # JSON syntax ok?
-  * `[cd ../qooxdoo-sdk &&`
-  * `./generate.py validate-manifest ../path/to/catalog/Manifest.json &&`
+  * `[cd ../qooxdoo-sdk/framework &&`
+  * `./generate.py validate-manifest ../path/to/catalog/and/contrib/Manifest.json &&`
   * `cd ../catalog.git]` # Manifest file ok?
   * `git add ...`
   * `git commit ...`
