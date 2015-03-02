@@ -1,9 +1,10 @@
 ## Prerequisites:
   * You are already a member of the team _Contributors_. 
     Request for that on our mailing list (qooxdoo-devel@lists.sourceforge.net).
+  * You have a clone of the catalog repo (this very repo)
 
 ## Follow the steps:
-  * `cd bin`
+  * `cd catalog.git/bin`
   * `./create-contrib-index.py`
   * `cd ..`
   * `git checkout gh-pages`
