@@ -8,6 +8,7 @@
   * `./create-contrib-index.py`
   * `cd ..`
   * `git checkout gh-pages`
+  * `git submodule update --init --recursive`
   * `mv contribindex.json json/`
   * `python -m SimpleHTTPServer 8000`
   * Check on `http://localhost:8000` if catalog website still works and contains your updates.
