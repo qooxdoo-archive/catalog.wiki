@@ -24,4 +24,4 @@
       ...
     }
 
-   Now the generator knows your contrib and you can use its sources.
+   Now the sources of the contrib will be incorporated during the following source/build runs of the Generator.
