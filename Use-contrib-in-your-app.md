@@ -10,7 +10,7 @@
     * get the files directly via Git (see *info/homepage* within `Manifest.json`)
     * get the files directly via SVN (see *info/download* within `Manifest.json`)
     * download the files as archive (see *info/download* within `Manifest.json`)
-    * download the files as archive (from Sourceforge): download the whole repo (http://sourceforge.net/p/qooxdoo-contrib/code/HEAD/tarball) and use just your desired contrib
+    * download the files as archive (from SourceForge): download the whole repo (http://sourceforge.net/p/qooxdoo-contrib/code/HEAD/tarball) and use just your desired contrib
   * Put the contrib code into your project:
     * For example `{my-qx-project}/contribs/{my-contrib}`
   * Use the contrib within your `config.json`
@@ -18,7 +18,7 @@
     "jobs": {
       "libraries": {
         "library": [
-          { "manifest": "contribs/dialog/Manifest.json" }
+          { "manifest": "contribs/dialog/1.2/Manifest.json" }
         ]
       }
       ...
