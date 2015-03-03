@@ -1,7 +1,7 @@
 ## Prerequisites:
   * You already are a member of the team _Contributors_. 
     Request it on the mailing list (qooxdoo-devel@lists.sourceforge.net).
-  * You have a [https://github.com/qooxdoo-contrib/catalog/wiki/Create-or-update-a-catalog-entry#clone-the-catalog](clone of the catalog) (this very repo)
+  * You have a [clone of the catalog](https://github.com/qooxdoo-contrib/catalog/wiki/Create-or-update-a-catalog-entry#clone-the-catalog) (this very repo)
 
 ## Follow the steps:
 
