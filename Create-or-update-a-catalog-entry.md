@@ -18,8 +18,8 @@
 ##### Manipulate your entry
 
   * create/update the Manifest.json file of your contrib
-  * `jshint ../contributions/your/contrib/Manifest.json`
-  * `cd ../qooxdoo-sdk/framework && ./generate.py validate-manifest ../contributions/your/contrib/Manifest.json`
+  * `jshint ../contributions/{your contrib}/Manifest.json`
+  * `cd ../qooxdoo-sdk/framework && ./generate.py validate-manifest ../contributions/{your contrib}/Manifest.json`
 
 ##### Push back changes
 
