@@ -6,7 +6,7 @@
   * Decide which contrib you want to use.
   * On the detail page of the contrib decide which version you want to use (see *Versions*).
   * Follow the link to the `Manifest.json`
-  * Dependending on where the contrib is hosted (e.g. GitHub or Sourceforge):
+  * Dependending on where the contrib is hosted (e.g. GitHub or SourceForge):
     * get the files directly via Git (see *info/homepage* within `Manifest.json`)
     * get the files directly via SVN (see *info/download* within `Manifest.json`)
     * download the files as archive (see *info/download* within `Manifest.json`)
@@ -15,6 +15,7 @@
     * For example `{my-qx-project}/contribs/{my-contrib}`
   * Use the contrib within your `config.json`
 
+<pre>
     "jobs": {
       "libraries": {
         "library": [
@@ -23,5 +24,6 @@
       }
       ...
     }
+</pre>
 
    Now the sources of the contrib will be incorporated during the following source/build runs of the Generator.
