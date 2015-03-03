@@ -38,6 +38,6 @@
     cause otherwise you break the catalog website during the next update. 
 
 
-## Updating the catalog website
+## Update the catalog website
 
 Now continue with [updating the catalog website](https://github.com/qooxdoo-contrib/catalog/wiki/Update-catalog-website).
