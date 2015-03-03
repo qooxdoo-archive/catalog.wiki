@@ -6,7 +6,7 @@
 
 ### Two possible ways:
 
-#### With cloning (more thoroughly and slower):
+#### With cloning (more thoroughly but more effort):
   * `git clone https://github.com/qooxdoo-contrib/catalog.git catalog.git`
   * `cd catalog.git`
   * create/update your Manifest.json files
@@ -17,7 +17,7 @@
   * `git commit ...`
   * `git push origin master`
 
-#### Without cloning (sloppy and faster):
+#### Without cloning (sloppy but effortless):
   * Just create/update the `Manifest.json` files via the GitHub UI.
     * https://help.github.com/articles/creating-new-files/
     * https://help.github.com/articles/editing-files-in-your-repository/
