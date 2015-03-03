@@ -1,8 +1,8 @@
 ## Prerequisites:
-  * You are already a member of the team _Contributors_. 
-    Request for that on our mailing list (qooxdoo-devel@lists.sourceforge.net).
-  * You have a SDK release of qooxdoo (or master clone) locally on your machine (for validating `Manifest.json`)
-  * You have [JSHint](http://jshint.com/) installed (for validating JSON).
+  * You already are a member of the team _Contributors_. 
+    Request it on the mailing list (qooxdoo-devel@lists.sourceforge.net).
+  * For validating `Manifest.json`: a SDK release of qooxdoo (or master clone) locally on your machine.
+  * For validating JSON: [JSHint](http://jshint.com/) installed.
 
 ### Two possible ways:
 
