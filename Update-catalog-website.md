@@ -17,7 +17,7 @@
 
 ##### Verify local changes
   * `python -m SimpleHTTPServer 8000`
-  * Check on `[http://localhost:8000](http://localhost:8000)` if catalog website still works and contains your updates.
+  * Check on [http://localhost:8000](`http://localhost:8000`) if catalog website still works and contains your updates.
 
 ##### Push changes
   * `git add json/contribindex.json`
