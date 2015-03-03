@@ -3,7 +3,7 @@
     Request it on the mailing list (qooxdoo-devel@lists.sourceforge.net).
   * You have a [clone of the catalog](https://github.com/qooxdoo-contrib/catalog/wiki/Create-or-update-a-catalog-entry#clone-the-catalog) (this very repo)
 
-## Follow the steps:
+## Follow these steps:
 
 ##### Create catalog index
 
