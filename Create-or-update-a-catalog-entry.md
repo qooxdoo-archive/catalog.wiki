@@ -6,7 +6,7 @@
 
 
 
-### Two possible ways:
+## Two possible ways:
 
 #### With cloning (thoroughly but more effort):
 
@@ -36,5 +36,8 @@
     * https://help.github.com/articles/editing-files-in-your-repository/
   * You're already done. However, make sure that you create well-formed and valid JSON files,
     cause otherwise you break the catalog website during the next update. 
+
+
+## Updating the catalog website
 
 Now continue with [updating the catalog website](https://github.com/qooxdoo-contrib/catalog/wiki/Update-catalog-website).
