@@ -1,6 +1,6 @@
 ## Prerequisites:
-  * You are already a member of the team _Contributors_. 
-    Request for that on our mailing list (qooxdoo-devel@lists.sourceforge.net).
+  * You already are a member of the team _Contributors_. 
+    Request it on the mailing list (qooxdoo-devel@lists.sourceforge.net).
   * You have a clone of the catalog repo (this very repo)
 
 ## Follow the steps:
@@ -15,4 +15,4 @@
   * `git add json/contribindex.json`
   * `git commit ...`
   * `git push origin gh-pages`
-  * Check on `http://qooxdoo.org/contrib/catalog/` if catalog website still works and contains your updates (can take a few minutes until GitHub updates the page).
+  * Check on `http://qooxdoo.org/contrib/catalog/` if catalog website still works and contains your updates (may take a few minutes until GitHub updates the page).
