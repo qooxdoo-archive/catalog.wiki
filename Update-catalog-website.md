@@ -17,7 +17,7 @@
 
 ##### Verify local changes
   * `python -m SimpleHTTPServer 8000`
-  * Check on [http://localhost:8000](`http://localhost:8000`) if catalog website still works and contains your updates.
+  * Check on [http://localhost:8000](http://localhost:8000) if catalog website still works and contains your updates.
 
 ##### Push changes
   * `git add json/contribindex.json`
@@ -25,4 +25,4 @@
   * `git push origin gh-pages`
 
 ##### Verify public changes
-  * Check on `http://qooxdoo.org/contrib/catalog/` if catalog website still works and contains your updates (may take a few minutes until GitHub updates the page).
+  * Check on [http://qooxdoo.org/contrib/catalog/](http://qooxdoo.org/contrib/catalog/) if catalog website still works and contains your updates (may take a few minutes until GitHub updates the page).
