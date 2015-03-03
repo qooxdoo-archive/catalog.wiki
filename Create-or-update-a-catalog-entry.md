@@ -6,12 +6,21 @@
 
 ### Two possible ways:
 
-#### With cloning (more thoroughly but more effort):
+#### With cloning (thoroughly but more effort):
+
+##### Local clone of the catalog
+
   * `git clone https://github.com/qooxdoo-contrib/catalog.git catalog.git`
   * `cd catalog.git`
-  * create/update your Manifest.json files
-  * `jshint ../path/to/catalog/Manifest.json`
-  * `cd ../qooxdoo-sdk/framework && ./generate.py validate-manifest ../path/to/catalog/and/contrib/Manifest.json`
+
+##### Manipulate your entry
+
+  * create/update the Manifest.json file of your contrib
+  * `jshint ../contributions/your/contrib/Manifest.json`
+  * `cd ../qooxdoo-sdk/framework && ./generate.py validate-manifest ../contributions/your/contrib/Manifest.json`
+
+##### Push back changes
+
   * `cd ../catalog.git`
   * `git add ...`
   * `git commit ...`
