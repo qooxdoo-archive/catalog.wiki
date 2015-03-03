@@ -4,11 +4,13 @@
   * For validating `Manifest.json`: a SDK release of qooxdoo (or master clone) locally on your machine.
   * For validating JSON: [JSHint](http://jshint.com/) installed.
 
+
+
 ### Two possible ways:
 
 #### With cloning (thoroughly but more effort):
 
-##### Local clone of the catalog
+##### Clone the catalog
 
   * `git clone https://github.com/qooxdoo-contrib/catalog.git catalog.git`
   * `cd catalog.git`
@@ -26,8 +28,10 @@
   * `git commit ...`
   * `git push origin master`
 
+
 #### Without cloning (sloppy but effortless):
-  * Just create/update the `Manifest.json` files via the GitHub UI.
+
+  * Just create/update your `Manifest.json` files via the GitHub webinterface.
     * https://help.github.com/articles/creating-new-files/
     * https://help.github.com/articles/editing-files-in-your-repository/
   * You're already done. However, make sure that you create well-formed and valid JSON files,
