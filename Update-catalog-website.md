@@ -25,4 +25,4 @@
   * `git push origin gh-pages`
 
 ##### Verify public changes
-  * Check on [http://qooxdoo.org/contrib/catalog/](http://qooxdoo.org/contrib/catalog/) if catalog website still works and contains your updates (may take a few minutes until GitHub updates the page).
+  * Check on [http://qooxdoo-contrib.github.io/catalog/](http://qooxdoo-contrib.github.io/catalog/) if catalog website still works and contains your updates (may take a few minutes until GitHub updates the page).
